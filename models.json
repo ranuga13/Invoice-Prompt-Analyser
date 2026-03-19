@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "id": "gemini-2.0-flash",
+      "provider": "gemini",
+      "label": "Gemini 2.0 Flash"
+    },
+    {
+      "id": "gemini-2.0-flash-lite",
+      "provider": "gemini",
+      "label": "Gemini 2.0 Flash Lite"
+    },
+    { "id": "gemini-1.5-pro", "provider": "gemini", "label": "Gemini 1.5 Pro" },
+    {
+      "id": "gemini-1.5-flash",
+      "provider": "gemini",
+      "label": "Gemini 1.5 Flash"
+    },
+    { "id": "gpt-4o", "provider": "openai", "label": "GPT-4o" },
+    { "id": "gpt-4o-mini", "provider": "openai", "label": "GPT-4o Mini" },
+    { "id": "gpt-4-turbo", "provider": "openai", "label": "GPT-4 Turbo" },
+    { "id": "o1", "provider": "openai", "label": "OpenAI o1" },
+    { "id": "o3-mini", "provider": "openai", "label": "OpenAI o3 Mini" }
+  ]
+}

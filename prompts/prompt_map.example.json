@@ -1,0 +1,11 @@
+{
+  "default": "./openai.txt",
+  "providers": {
+    "openai": "./openai.txt",
+    "gemini": "./gemini.txt"
+  },
+  "models": {
+    "gpt-4o": "./openai.txt",
+    "gemini-2.0-flash": "./gemini.txt"
+  }
+}

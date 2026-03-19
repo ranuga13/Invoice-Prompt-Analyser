@@ -1,0 +1,70 @@
+{
+  "vendorName": "Wood, Simpson and Summers",
+  "vendorAddress": "7000 Graves Ville, Juliastad, OH 02764",
+  "vendorTaxId": "968-86-1662",
+  "invoiceNumber": "11580833",
+  "invoiceDate": "2019-11-24",
+  "dueDate": null,
+  "currency": "USD",
+  "subtotal": 4671.23,
+  "taxAmount": 467.12,
+  "totalAmount": 5138.35,
+  "lineItems": [
+    {
+      "description": "Dell Optiplex SFF Desktop Computer Windows 10 4GB 160GB",
+      "quantity": 1,
+      "unitPrice": 89.99,
+      "total": 89.99
+    },
+    {
+      "description": "Dell Desktop Computer Intel Core 2 Duo 8GB 1TB HD Windows 10 PC 22\" LCD Wifi",
+      "quantity": 3,
+      "unitPrice": 69.95,
+      "total": 209.85
+    },
+    {
+      "description": "HP 6200 Pro Core i7 3.4GHz Quad Core 16GB 500GB Computer",
+      "quantity": 5,
+      "unitPrice": 256.68,
+      "total": 1283.4
+    },
+    {
+      "description": "Vintage Microsolutions Pentium 133mhz Desktop Tower PC Windows 95 5.25 Floppy",
+      "quantity": 3,
+      "unitPrice": 390.0,
+      "total": 1170.0
+    },
+    {
+      "description": "Dell OptiPlex 7060 SFF Computer, 8th Gen Core i5, 8GB DDR4, New 240GB SSD, DVD",
+      "quantity": 4,
+      "unitPrice": 202.5,
+      "total": 810.0
+    },
+    {
+      "description": "Custom Gaming PC Computer FX-6300 3.5GHz 8GB RAM 128GB SSD 1 TB HDD RX 580 4GB",
+      "quantity": 1,
+      "unitPrice": 449.99,
+      "total": 449.99
+    },
+    {
+      "description": "Custom Build HP Desktop Computer 16GB | 2TB | SSD | Windows 10 Windows 7 PC WiFi",
+      "quantity": 2,
+      "unitPrice": 329.0,
+      "total": 658.0
+    }
+  ],
+  "fieldConfidence": {
+    "vendorName": 1.0,
+    "vendorAddress": 1.0,
+    "vendorTaxId": 1.0,
+    "invoiceNumber": 1.0,
+    "invoiceDate": 1.0,
+    "dueDate": 0.0,
+    "currency": 1.0,
+    "subtotal": 1.0,
+    "taxAmount": 1.0,
+    "totalAmount": 1.0
+  },
+  "overallConfidence": 0.98,
+  "extractionNotes": "All calculated totals match the invoice summary."
+}
